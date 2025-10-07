@@ -1,13 +1,13 @@
 
 
 import React,{useState} from 'react'
-import Strenth from './Project2/Strenth';
+import PasswordStrength from './assets/Strengthproject/Passwordstrength';
 
 function App() {
   
   return (
     <div>
-      <Strenth/>
+      <PasswordStrength/>
     </div>
   );
 };
